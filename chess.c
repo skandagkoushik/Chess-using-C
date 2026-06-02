@@ -646,6 +646,11 @@ int main() {
                if (selectedRow != -1 && isvalid(selectedRow, selectedCol, drawR, drawC, chessboard)) {
                  DrawRectangle(c * squareSize + 10, r * squareSize + 10, squareSize - 20, squareSize - 20, Fade(GREEN, 0.5f));
                 }
+                if(chessboard[drawR][drawC]=='k' || chessboard[drawR][drawC]=='K'){
+                    if(ischeck(drawR, drawC, chessboard)){
+                        DrawRectangle(c * squareSize + 10, r * squareSize + 10, squareSize - 20, squareSize - 20, Fade(RED, 0.5f));
+                    }
+                }
             }
         }
 
